@@ -15,6 +15,9 @@
   <img src="https://img.shields.io/github/stars/Ming-QWQ520/iconvert?style=social" alt="Stars">
 </p>
 
+
+**iConvert** — an iOS-Cupertino-styled media converter for Android: batch image, video and audio conversion with quality / fps / bitrate controls and a background queue.
+
 ## 📱 简介
 
 iConvert 是一款采用纯 iOS 设计语言（Cupertino）的媒体格式转换工具，支持图片、视频、音频的批量转换。
